@@ -9,8 +9,7 @@
 - **Same code, any day.** Swap the file path for an API URL with your key in the `api_key` header (example at the end of
   Quick start): one Parquet file per market, data type and UTC day, or one ZIP per Up/Down series per day.
   [API reference](https://pmdata.dev/docs/api-reference?utm_source=github&utm_medium=dataset&utm_campaign=btc5m-sample)
-- **Every market and date.** Crypto Up/Down markets from 2026-03-28 and every other Polymarket market (politics, sports,
-  weather, crypto and more) from 2026-05-01. The free [markets catalog](https://pmdata.dev/docs/schemas/polymarket/markets-catalog?utm_source=github&utm_medium=dataset&utm_campaign=btc5m-sample)
+- **Every market and date.** Every Polymarket market (politics, sports, weather, crypto and more) from 2026-03-15. The free [markets catalog](https://pmdata.dev/docs/schemas/polymarket/markets-catalog?utm_source=github&utm_medium=dataset&utm_campaign=btc5m-sample)
   lists each market with the first and last day recorded: `https://public-data.pmdata.dev/v1/polymarket/markets.parquet`,
   no API key, updated daily.
 - **Free account.** 600 downloads at sign-up, then 50 per month, for data older than 3 weeks; students and academic
