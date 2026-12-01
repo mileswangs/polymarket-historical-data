@@ -12,9 +12,7 @@
 
 ## Why this data
 
-Polymarket's API returns the order book as it is now, and price history only as a line. Past
-order books exist only if someone recorded the WebSocket feed while the market was live.
-PMData records it:
+Polymarket's API has no historical order books, only the current one. PMData records the live WebSocket feed:
 
 - Every `book` and `price_change` WebSocket message, unmodified, so any book can be rebuilt at
   any moment.
