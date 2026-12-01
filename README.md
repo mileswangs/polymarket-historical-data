@@ -58,4 +58,4 @@ Sample data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit P
 
 ---
 
-More prediction market tools: [Prediction Market Tools](https://www.predictionmarket.tools/)
+More prediction market tools: [Prediction Market Tools](https://www.predictionmarket.tools/) · [Polymarket Tools Directory](https://polymart.app)
