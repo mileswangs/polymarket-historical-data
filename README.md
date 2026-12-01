@@ -55,3 +55,7 @@ market, use its final prices or Polymarket's Gamma API.
 ## License
 
 Sample data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit PMData. Code: MIT.
+
+---
+
+More prediction market tools: [Prediction Market Tools](https://www.predictionmarket.tools/)
