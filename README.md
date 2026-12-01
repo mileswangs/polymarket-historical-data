@@ -4,11 +4,11 @@
 
 14 consecutive days (2026-08-08 to 2026-08-21), all 4,032 BTC Up/Down 5m markets. Every order book update as Polymarket sent it, every trade and on-chain fill, plus Chainlink Data Streams and the 60s TWAP that decides each market. Collected colocated with Polymarket in AWS London at 4.6 ms median latency, over two redundant WebSocket connections per market.
 
+**Need more data?** [pmdata.dev](https://pmdata.dev/?utm_source=github&utm_medium=dataset&utm_campaign=btc5m-sample) has all Polymarket data since 2026-03-15.
+
 | Free dataset | Where |
 | --- | --- |
 | BTC Up/Down 5m, 2026-08-08 to 2026-08-21: 4,032 markets, 457M order book events, 6.7M trades, 21.3M on-chain fills, Chainlink BTC/USD price and 60s TWAP (5.6 GB Parquet) | [Hugging Face](https://huggingface.co/datasets/mileswangs/polymarket-btc-updown-5m-orderbook-tick-data) · [Kaggle](https://www.kaggle.com/datasets/sumire2/polymarket-btc-updown-5m-order-book-tick-data) |
-
-This sample comes from PMData, which records every Polymarket market from 2026-03-15; other days and markets are on [pmdata.dev](https://pmdata.dev/?utm_source=github&utm_medium=dataset&utm_campaign=btc5m-sample).
 
 ## Why this data
 
