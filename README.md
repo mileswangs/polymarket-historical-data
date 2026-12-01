@@ -1,6 +1,6 @@
 # Polymarket Historical Data: BTC Up/Down 5m Research Dataset
 
-**Everything you need to research Polymarket BTC Up/Down 5m markets in one dataset: tick-level L2 order books, on-chain trades, and the Chainlink price they settle on.**
+**Everything you need to research Polymarket BTC Up/Down 5m markets in one dataset: tick-level L2 order books, trades, on-chain fills, and the Chainlink price they settle on.**
 
 14 consecutive days (2026-08-08 to 2026-08-21), all 4,032 BTC Up/Down 5m markets. Every order book update as Polymarket sent it, every trade and on-chain fill, plus Chainlink Data Streams and the 60s TWAP that decides each market. Collected colocated with Polymarket in AWS London at 4.6 ms median latency, over two redundant WebSocket connections per market.
 
