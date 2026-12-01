@@ -16,9 +16,8 @@ Polymarket's API has no historical order books, only the current one. PMData rec
 
 - Every `book` and `price_change` WebSocket message, unmodified, so any book can be rebuilt at
   any moment.
-- Low latency: collected next to Polymarket's exchange in AWS London, so each row's receive time is
-  4.6 ms median after Polymarket's own event time. Both
-  timestamps are in microseconds, on a clock synced to [AWS PHC](https://aws.amazon.com/blogs/compute/its-about-time-microsecond-accurate-clocks-on-amazon-ec2-instances/).
+- **Low latency.** Collected in AWS London, colocated with Polymarket. Minimal timestamp error via
+  [AWS PHC](https://aws.amazon.com/blogs/compute/its-about-time-microsecond-accurate-clocks-on-amazon-ec2-instances/). 4.6 ms median latency.
 - Two WebSocket connections per market, on separate networks.
 - Chainlink Data Streams and TWAP, collected directly from Chainlink. From 2026-08-14 on, the 60s
   TWAP reproduces 2,263 of 2,265 recorded outcomes.
